@@ -1,0 +1,20 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1368.16" height="1374.31" viewBox="0 0 1368.16 1374.31" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1061">
+<path id="Ellipse 70" d="M688.667 234.618C939.659 234.619 1143.12 436.019 1143.12 684.449C1143.12 932.878 939.659 1134.28 688.667 1134.28C437.674 1134.28 234.213 932.878 234.213 684.449C234.213 436.019 437.674 234.618 688.667 234.618Z" stroke="#38B000"/>
+<foreignObject x="99.9683" y="104.982" width="1169" height="1169"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(2px);clip-path:url(#bgblur_0_0_75_clip_path);height:100%;width:100%"></div></foreignObject><circle id="Ellipse 74" data-figma-bg-blur-radius="4" cx="684.468" cy="689.482" r="580" stroke="#38B000"/>
+<path id="Ellipse 71" d="M684.195 367.394C858.635 367.394 1000.04 507.367 1000.04 680.023C1000.04 852.678 858.635 992.651 684.195 992.651C509.754 992.651 368.351 852.678 368.351 680.023C368.351 507.367 509.754 367.394 684.195 367.394Z" stroke="#38B000"/>
+<path id="Ellipse 72" d="M688.667 513.447C782.851 513.447 859.193 589.022 859.193 682.236C859.193 775.45 782.851 851.024 688.667 851.024C594.483 851.024 518.14 775.451 518.14 682.236C518.14 589.022 594.483 513.447 688.667 513.447Z" stroke="#38B000"/>
+<line id="Line 35" x1="683.007" y1="1269.99" x2="694.136" y2="108.991" stroke="#38B000" stroke-width="1.5"/>
+<line id="Line 36" x1="102.753" y1="683.243" x2="1263.75" y2="689.243" stroke="#38B000" stroke-width="1.5"/>
+<line id="Line 37" opacity="0.8" x1="280.223" y1="1104.91" x2="1092.03" y2="274.903" stroke="#38B000" stroke-width="0.8"/>
+<line id="Line 42" opacity="0.8" y1="-0.4" x2="1160.45" y2="-0.4" transform="matrix(-0.688521 -0.725217 -0.725217 0.688521 1086 1106.27)" stroke="#38B000" stroke-width="0.8"/>
+<path id="Ellipse 73" d="M562.233 123.683C636.066 107.44 712.329 105.932 786.665 119.243C861.002 132.555 931.957 160.425 995.48 201.263L684.081 687.156L562.233 123.683Z" fill="url(#paint0_linear_0_75)" fill-opacity="0.17"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_0_75_clip_path" transform="translate(-99.9683 -104.982)"><circle cx="684.468" cy="689.482" r="580"/>
+</clipPath><linearGradient id="paint0_linear_0_75" x1="562.233" y1="123.683" x2="686.079" y2="686.743" gradientUnits="userSpaceOnUse">
+<stop stop-color="#C1FFA4"/>
+<stop offset="1" stop-color="#38B000"/>
+</linearGradient>
+</defs>
+</svg>
