@@ -177,7 +177,7 @@ export const allies = {
   title: "Allied Organizations",
   organizations: [
     { name: "Partner", tone: "sand", logo: "/images/allies/ally-1.webp" },
-    { name: "Golden Sponsor", tone: "gold", logo: "/images/allies/ally-2.webp" },
+    { name: "Silver Sponsor", tone: "silver", logo: "/images/allies/ally-2.webp" },
     { name: "Tech Partner", tone: "signal", logo: "/images/allies/ally-3.webp" },
     { name: "Bronze Sponsor", tone: "sand", logo: "/images/allies/ally-4.webp" },
     { name: "Partner", tone: "sand", logo: "/images/allies/ally-5.webp" },
