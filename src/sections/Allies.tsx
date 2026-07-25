@@ -6,6 +6,7 @@ const tones = {
   red: "border-red-600 text-red-600",
   gold: "border-[#ffc300] text-[#ffc300]",
   sand: "border-[#d7b28c] text-[#d7b28c]",
+  silver: "border-[#BFC5CC] text-[#BFC5CC]",
 };
 
 function AllyCard({ name, tone, logo }: (typeof allies.organizations)[number]) {

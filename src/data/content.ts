@@ -37,7 +37,7 @@ export const hero = {
 
 export const countdown = {
   title: "mission started",
-  target: "2026-07-30T09:00:00+01:00",
+  target: "2026-07-29T00:00:00+01:00",
   units: [
     { key: "days", label: "Days" },
     { key: "hours", label: "hours" },
@@ -181,8 +181,8 @@ export const allies = {
     { name: "Tech Partner", tone: "signal", logo: "/images/allies/ally-3.png" },
     { name: "Bronze Sponsor", tone: "sand", logo: "/images/allies/ally-4.png" },
     { name: "Partner", tone: "sand", logo: "/images/allies/ally-5.png" },
-    { name: "Silver Sponsor", tone: "sand", logo: "/images/allies/ally-6.png" },
-    { name: "Silver Sponsor", tone: "sand", logo: "/images/allies/ally-7.png" },
+    { name: "Silver Sponsor", tone: "silver", logo: "/images/allies/ally-6.png" },
+    { name: "Silver Sponsor", tone: "silver", logo: "/images/allies/ally-7.png" },
   ],
   card: "/images/allies/ally-card.png",
 };
