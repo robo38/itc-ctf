@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./fonts.css";
 
 @theme {
   /* Must be rem to match the built-in scale: Tailwind sorts breakpoints with
@@ -85,11 +86,19 @@
   }
 }
 
+/* JAGTECH is the countdown display face. The font files were never committed —
+   public/fonts/jagtech.woff2 and .ttf both 404, so the browser was fetching the
+   SPA fallback HTML and failing to parse it as a font on every load ("invalid
+   sfntVersion"). The digits have therefore always rendered in the Share Tech
+   Mono fallback below. Drop the real files into public/fonts/ and uncomment to
+   restore it; it is not a Google font, so it can't be fetched automatically.
+
 @font-face {
   font-family: "JAGTECH";
   src: url("/fonts/jagtech.woff2") format("woff2"), url("/fonts/jagtech.ttf") format("truetype");
   font-display: swap;
 }
+*/
 
 @keyframes glitch-shift {
   0%,

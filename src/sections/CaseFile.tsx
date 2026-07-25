@@ -7,18 +7,18 @@ import { useSelection } from "../hooks/useSelection";
 function Radar({ className }: { className: string }) {
   return (
     <div className={`pointer-events-none absolute h-[495px] w-[499px] ${className}`}>
-      <img src="/images/case-file/case-radar-ring-1.svg" alt="" className="absolute inset-0 h-full w-full" />
-      <img
+      <img loading="lazy" decoding="async" src="/images/case-file/case-radar-ring-1.svg" alt="" className="absolute inset-0 h-full w-full" />
+      <img loading="lazy" decoding="async"
         src="/images/case-file/case-radar-ring-2.svg"
         alt=""
         className="absolute top-1/2 left-1/2 h-[344px] w-[346px] -translate-x-1/2 -translate-y-1/2"
       />
-      <img
+      <img loading="lazy" decoding="async"
         src="/images/case-file/case-radar-ring-3.svg"
         alt=""
         className="absolute top-1/2 left-1/2 h-[186px] w-[187px] -translate-x-1/2 -translate-y-1/2"
       />
-      <img
+      <img loading="lazy" decoding="async"
         src="/images/case-file/case-radar-sweep.svg"
         alt=""
         className="absolute top-1/2 left-1/2 h-[498px] w-[495px] origin-center -translate-x-1/2 -translate-y-1/2 animate-sweep"
@@ -35,8 +35,8 @@ export function CaseFile() {
 
   return (
     <section id="case-file" className="scroll-mt-20 relative lg:scroll-mt-28 overflow-hidden bg-void px-5 py-20 sm:px-8 lg:py-28 3xl:py-36">
-      <img
-        src="/images/case-file/world-map.png"
+      <img loading="lazy" decoding="async"
+        src="/images/case-file/world-map.webp"
         alt=""
         className="pointer-events-none absolute top-1/2 left-1/2 h-[86%] max-h-none w-auto max-w-[96%] -translate-x-1/2 -translate-y-1/2 object-contain mix-blend-screen"
         style={{ filter: "contrast(1.9) brightness(2.8) saturate(1.7)" }}

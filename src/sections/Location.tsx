@@ -10,14 +10,14 @@ const top = (y: number) => y - LOCATION_CANVAS.top;
 function DesktopLocation() {
   return (
     <DesignCanvas width={LOCATION_CANVAS.width} height={LOCATION_CANVAS.height}>
-      <img
+      <img loading="lazy" decoding="async"
         src={location.paper}
         alt=""
         className="absolute max-w-none"
         style={{ left: 0, top: -24, width: 1495, height: 1162 }}
       />
 
-      <img
+      <img loading="lazy" decoding="async"
         src={location.marker}
         alt=""
         className="absolute max-w-none"
@@ -33,7 +33,7 @@ function DesktopLocation() {
         className="absolute flex items-center justify-center"
         style={{ left: 519.98, top: top(7779.5), width: 574.53, height: 339.5 }}
       >
-        <img
+        <img loading="lazy" decoding="async"
           src={location.link}
           alt=""
           className="max-w-none"
@@ -41,7 +41,7 @@ function DesktopLocation() {
         />
       </div>
 
-      <img
+      <img loading="lazy" decoding="async"
         src={location.marker}
         alt=""
         className="absolute max-w-none"
@@ -52,7 +52,7 @@ function DesktopLocation() {
         className="absolute flex items-center justify-center"
         style={{ left: 848, top: top(7615), width: 555.92, height: 607.13 }}
       >
-        <img
+        <img loading="lazy" decoding="async"
           src={location.photos[0]}
           alt=""
           className="max-w-none object-cover shadow-[0_4px_24px_rgba(0,0,0,0.4)]"
@@ -60,14 +60,14 @@ function DesktopLocation() {
         />
       </div>
 
-      <img
+      <img loading="lazy" decoding="async"
         src={location.photos[1]}
         alt=""
         className="absolute object-cover shadow-[0_4px_24px_rgba(0,0,0,0.4)]"
         style={{ left: 1003, top: top(7728), width: 353, height: 438 }}
       />
 
-      <img
+      <img loading="lazy" decoding="async"
         src={location.pin}
         alt=""
         className="absolute"
@@ -106,11 +106,11 @@ function DesktopLocation() {
 function MobileLocation() {
   return (
     <div className="relative overflow-hidden">
-      <img src={location.paper} alt="" className="absolute inset-0 h-full w-full object-cover" />
+      <img loading="lazy" decoding="async" src={location.paper} alt="" className="absolute inset-0 h-full w-full object-cover" />
 
       <div className="relative flex flex-col gap-8 px-5 py-14">
         <div className="flex items-center justify-center gap-3">
-          <img src={location.pin} alt="" className="h-11 w-auto shrink-0" />
+          <img loading="lazy" decoding="async" src={location.pin} alt="" className="h-11 w-auto shrink-0" />
           <h2 className="font-dossier text-[34px] text-blood-deep capitalize">
             <GlitchText text={location.title} />
           </h2>
@@ -124,12 +124,12 @@ function MobileLocation() {
         </Reveal>
 
         <Reveal delay={100} className="relative flex justify-center py-6">
-          <img
+          <img loading="lazy" decoding="async"
             src={location.photos[0]}
             alt=""
             className="w-[58%] -rotate-[22.84deg] object-cover shadow-[0_4px_24px_rgba(0,0,0,0.4)]"
           />
-          <img
+          <img loading="lazy" decoding="async"
             src={location.photos[1]}
             alt=""
             className="absolute top-[12%] right-[4%] w-[52%] object-cover shadow-[0_4px_24px_rgba(0,0,0,0.4)]"
@@ -137,7 +137,7 @@ function MobileLocation() {
         </Reveal>
 
         <Reveal delay={150} className="relative">
-          <img
+          <img loading="lazy" decoding="async"
             src={location.marker}
             alt=""
             className="pointer-events-none absolute -top-[18%] -left-[22%] w-[62%] max-w-none"

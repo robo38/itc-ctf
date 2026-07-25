@@ -46,7 +46,7 @@ function DesktopBoard() {
   return (
     <DesignCanvas width={BOARD_WIDTH} height={BOARD_HEIGHT}>
       {boardBackdrop.map((layer, index) => (
-        <img
+        <img loading="lazy" decoding="async"
           key={`backdrop-${index}`}
           src={layer.src}
           alt=""
@@ -71,7 +71,7 @@ function DesktopBoard() {
             height: string.height,
           }}
         >
-          <img
+          <img loading="lazy" decoding="async"
             src={string.src}
             alt=""
             className="max-w-none"
@@ -116,8 +116,8 @@ function DesktopBoard() {
 function MobileBoard() {
   return (
     <div className="relative flex flex-col gap-10 px-5 py-12">
-      <img
-        src="/images/evidence-board/board-paper.png"
+      <img loading="lazy" decoding="async"
+        src="/images/evidence-board/board-paper.webp"
         alt=""
         className="absolute inset-0 h-full w-full object-cover"
       />

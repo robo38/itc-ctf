@@ -10,11 +10,11 @@ export function CroppedImage({ src, alt = "", className = "" }: CroppedImageProp
   const crop = imageCrops[src];
 
   if (!crop) {
-    return <img src={src} alt={alt} className={`h-full w-full object-cover ${className}`} />;
+    return <img loading="lazy" decoding="async" src={src} alt={alt} className={`h-full w-full object-cover ${className}`} />;
   }
 
   return (
-    <img
+    <img loading="lazy" decoding="async"
       src={src}
       alt={alt}
       className={`absolute max-w-none ${className}`}

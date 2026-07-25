@@ -13,7 +13,7 @@ export function LoadingScreen({ message, progress, leaving }: LoadingScreenProps
         leaving ? "pointer-events-none opacity-0" : "opacity-100"
       }`}
     >
-      <img
+      <img decoding="async"
         src="/images/loading/loading-grid.svg"
         alt=""
         className="pointer-events-none absolute top-[-20.2%] left-[-4.16%] h-[126%] w-[108.32%] max-w-none"

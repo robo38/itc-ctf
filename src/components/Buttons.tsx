@@ -11,7 +11,7 @@ export function PrimaryButton({ label, href, className = "" }: ButtonProps) {
       className={`group flex w-full max-w-[clamp(294px,12.25em,478px)] items-center justify-center gap-[max(10px,0.42em)] rounded-[4px] bg-linear-[99deg,#e61707_18%,#620101_98%] p-[max(10px,0.42em)] font-code text-[clamp(14px,1.61cqw,39px)] font-medium tracking-wide text-bone uppercase drop-shadow-[0_4px_6px_rgba(230,23,7,0.24)] transition hover:brightness-125 ${className}`}
     >
       {label}
-      <img
+      <img loading="lazy" decoding="async"
         src="/images/ui/icon-arrow.svg"
         alt=""
         className="h-[max(24px,1em)] w-auto shrink-0 rotate-180 transition-transform group-hover:translate-x-1"

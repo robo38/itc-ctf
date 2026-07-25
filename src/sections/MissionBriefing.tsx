@@ -15,7 +15,7 @@ export function MissionBriefing() {
         </h2>
 
         <div className="relative mt-2 h-0 w-full">
-          <img
+          <img loading="lazy" decoding="async"
             src={briefing.spotlight}
             alt=""
             className="pointer-events-none absolute top-0 left-1/2 w-[100.3%] max-w-none -translate-x-1/2"
@@ -32,8 +32,8 @@ export function MissionBriefing() {
                   onClick={() => steps.select(index)}
                   className="group relative aspect-[135/59] min-w-0 flex-1"
                 >
-                  <img
-                    src={index === steps.index ? "/images/briefing/tab-active.png" : "/images/briefing/tab-idle.png"}
+                  <img loading="lazy" decoding="async"
+                    src={index === steps.index ? "/images/briefing/tab-active.webp" : "/images/briefing/tab-idle.webp"}
                     alt=""
                     className={`absolute inset-0 h-full w-full object-fill transition ${
                       index === steps.index ? "" : "opacity-85 group-hover:opacity-100"
@@ -51,8 +51,8 @@ export function MissionBriefing() {
             </div>
 
             <div className="relative lg:aspect-[1213/712]">
-              <img
-                src="/images/briefing/briefing-paper.png"
+              <img loading="lazy" decoding="async"
+                src="/images/briefing/briefing-paper.webp"
                 alt=""
                 className="absolute inset-0 h-full w-full object-fill"
               />
@@ -74,7 +74,7 @@ export function MissionBriefing() {
 
                 <div className="flex justify-center lg:absolute lg:top-[15.25%] lg:left-[65.3%] lg:block lg:w-[34.4%]">
                   <div className="w-full max-w-[260px] rotate-[8.27deg] rounded-[16px] bg-linear-[100deg,#d9d9d9,#a6a6a6_50%,#8d8d8d_75%,#737373] p-4 shadow-[0_10px_30px_rgba(0,0,0,0.4)] lg:max-w-none lg:p-[6%]">
-                    <img src={entry.photo} alt="" className="w-full rounded-[4px]" />
+                    <img loading="lazy" decoding="async" src={entry.photo} alt="" className="w-full rounded-[4px]" />
                   </div>
                 </div>
               </div>

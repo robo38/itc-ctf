@@ -8,7 +8,7 @@ export function Countdown() {
 
   return (
     <section className="relative overflow-hidden bg-void px-5 py-20 sm:px-8 lg:py-28 3xl:py-36">
-      <img
+      <img loading="lazy" decoding="async"
         src="/images/countdown/countdown-glow.svg"
         alt=""
         className="pointer-events-none absolute top-1/2 left-1/2 w-[900px] max-w-none -translate-x-1/2 -translate-y-1/2 opacity-60 3xl:w-[1150px] 4xl:w-[1360px]"

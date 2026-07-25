@@ -20,8 +20,8 @@ function AllyCard({ name, tone, logo }: (typeof allies.organizations)[number]) {
         {name}
       </span>
       <div className="relative h-[266px] w-full sm:h-[349px]">
-        <img src={allies.card} alt="" className="absolute inset-0 h-full w-full object-fill" />
-        <img
+        <img decoding="async" src={allies.card} alt="" className="absolute inset-0 h-full w-full object-fill" />
+        <img decoding="async"
           src={logo}
           alt={name}
           className="absolute top-1/2 left-1/2 max-h-[45%] max-w-[62%] -translate-x-1/2 -translate-y-1/2 object-contain"

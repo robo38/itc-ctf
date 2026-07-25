@@ -33,7 +33,7 @@ function RadarBoard({ day }: { day: TimelineDay }) {
 
   return (
     <DesignCanvas width={TIMELINE_WIDTH} height={TIMELINE_HEIGHT}>
-      <img
+      <img loading="lazy" decoding="async"
         src="/images/timeline/timeline-radar.svg"
         alt=""
         className="absolute max-w-none"
@@ -60,13 +60,13 @@ function RadarBoard({ day }: { day: TimelineDay }) {
         }}
       />
 
-      <img
+      <img loading="lazy" decoding="async"
         src="/images/timeline/timeline-edge.svg"
         alt=""
         className="absolute max-w-none"
         style={{ left: 0, top: 9.76, width: 1413, height: 100 }}
       />
-      <img
+      <img loading="lazy" decoding="async"
         src="/images/timeline/timeline-edge.svg"
         alt=""
         className="absolute max-w-none -scale-y-100"
@@ -88,7 +88,7 @@ function RadarBoard({ day }: { day: TimelineDay }) {
                 height: RADAR_NODE_SIZE.height,
               }}
             >
-              <img
+              <img loading="lazy" decoding="async"
                 src="/images/timeline/timeline-node-red.svg"
                 alt=""
                 className="absolute inset-0 h-full w-full transition-opacity ease-out"
@@ -97,7 +97,7 @@ function RadarBoard({ day }: { day: TimelineDay }) {
                   transitionDuration: active ? "90ms" : "560ms",
                 }}
               />
-              <img
+              <img loading="lazy" decoding="async"
                 src="/images/timeline/timeline-node-green.svg"
                 alt=""
                 className="absolute inset-0 h-full w-full transition-all ease-out"

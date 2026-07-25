@@ -38,7 +38,7 @@ function Meta() {
     <div className="flex flex-col gap-[clamp(10px,0.8cqw,20px)]">
       {hero.meta.map((item) => (
         <div key={item.text} className="flex items-center gap-[clamp(8px,0.67cqw,16px)]">
-          <img
+          <img loading="lazy" decoding="async"
             src={item.icon}
             alt=""
             className="w-[clamp(26px,2.68cqw,64px)] shrink-0 drop-shadow-[0_0_6px_rgba(0,0,0,0.9)]"
@@ -64,7 +64,9 @@ function DesktopHero() {
   return (
     <div className="@container relative mx-auto aspect-[1495/1007] w-full max-w-[min(2400px,180vh)] overflow-hidden">
       <img
-        src="/images/hero/hero-texture.png"
+        fetchPriority="high"
+        decoding="async"
+        src="/images/hero/hero-texture.webp"
         alt=""
         className="absolute inset-0 h-full w-full object-cover"
       />
@@ -96,7 +98,9 @@ function MobileHero() {
   return (
     <div className="relative overflow-hidden">
       <img
-        src="/images/hero/hero-texture.png"
+        fetchPriority="high"
+        decoding="async"
+        src="/images/hero/hero-texture.webp"
         alt=""
         className="absolute inset-0 h-full w-full object-cover"
       />

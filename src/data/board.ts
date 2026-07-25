@@ -45,9 +45,9 @@ export type BoardBackdrop = {
 };
 
 export const boardBackdrop: BoardBackdrop[] = [
-  { left: -552, top: 883, width: 2511.18, height: 1739.25, src: "/images/evidence-board/board-paper.png" },
-  { left: -151.47, top: 872.79, width: 867.93, height: 593.25, src: "/images/evidence-board/board-strip.png" },
-  { left: 1012, top: 1967, width: 867.93, height: 593.25, src: "/images/evidence-board/board-strip.png" },
+  { left: -552, top: 883, width: 2511.18, height: 1739.25, src: "/images/evidence-board/board-paper.webp" },
+  { left: -151.47, top: 872.79, width: 867.93, height: 593.25, src: "/images/evidence-board/board-strip.webp" },
+  { left: 1012, top: 1967, width: 867.93, height: 593.25, src: "/images/evidence-board/board-strip.webp" },
 ];
 
 export const boardStrings: BoardString[] = [
@@ -75,7 +75,7 @@ export const boardPhotos: BoardLayer[] = [
     innerWidth: 214,
     innerHeight: 246,
     radius: 33,
-    src: "/images/evidence-board/board-vault.png",
+    src: "/images/evidence-board/board-vault.webp",
   },
   {
     left: 631.66,
@@ -86,7 +86,7 @@ export const boardPhotos: BoardLayer[] = [
     innerWidth: 281,
     innerHeight: 213,
     radius: 12,
-    src: "/images/evidence-board/board-photo-d.png",
+    src: "/images/evidence-board/board-photo-d.webp",
   },
   {
     left: 1078.01,
@@ -97,7 +97,7 @@ export const boardPhotos: BoardLayer[] = [
     innerWidth: 330,
     innerHeight: 214,
     radius: 10,
-    src: "/images/evidence-board/board-photo-e.png",
+    src: "/images/evidence-board/board-photo-e.webp",
   },
   {
     left: 77,
@@ -107,7 +107,7 @@ export const boardPhotos: BoardLayer[] = [
     rotate: -4.45,
     innerWidth: 255,
     innerHeight: 290,
-    src: "/images/evidence-board/board-photo-a.png",
+    src: "/images/evidence-board/board-photo-a.webp",
   },
   {
     left: 1229.01,
@@ -118,7 +118,7 @@ export const boardPhotos: BoardLayer[] = [
     innerWidth: 228,
     innerHeight: 174,
     radius: 3,
-    src: "/images/evidence-board/board-photo-f.png",
+    src: "/images/evidence-board/board-photo-f.webp",
   },
   {
     left: 990.02,
@@ -129,7 +129,7 @@ export const boardPhotos: BoardLayer[] = [
     innerWidth: 323,
     innerHeight: 227,
     radius: 37,
-    src: "/images/evidence-board/board-photo-b.png",
+    src: "/images/evidence-board/board-photo-b.webp",
   },
   {
     left: 226,
@@ -139,7 +139,7 @@ export const boardPhotos: BoardLayer[] = [
     rotate: 0,
     innerWidth: 372.85,
     innerHeight: 206,
-    src: "/images/evidence-board/board-note.png",
+    src: "/images/evidence-board/board-note.webp",
   },
   {
     left: 1053.01,
@@ -150,7 +150,7 @@ export const boardPhotos: BoardLayer[] = [
     innerWidth: 303,
     innerHeight: 201,
     radius: 9,
-    src: "/images/evidence-board/board-photo-c.png",
+    src: "/images/evidence-board/board-photo-c.webp",
   },
   {
     left: 215,
@@ -161,7 +161,7 @@ export const boardPhotos: BoardLayer[] = [
     innerWidth: 224,
     innerHeight: 297,
     radius: 42,
-    src: "/images/evidence-board/board-present-day.png",
+    src: "/images/evidence-board/board-present-day.webp",
   },
 ];
 
@@ -182,7 +182,7 @@ export const boardCaptions: BoardCaption[] = [
       innerWidth: 250.9,
       innerHeight: 315.07,
       radius: 50,
-      src: "/images/evidence-board/board-trophy-1966.png",
+      src: "/images/evidence-board/board-trophy-1966.webp",
     },
   },
   {
@@ -201,7 +201,7 @@ export const boardCaptions: BoardCaption[] = [
       innerWidth: 324,
       innerHeight: 291.8,
       radius: 57,
-      src: "/images/evidence-board/board-no-evidence.png",
+      src: "/images/evidence-board/board-no-evidence.webp",
     },
   },
   {
@@ -218,16 +218,16 @@ export const boardMilestones = [
   {
     year: "1966",
     text: "the rophy disappears",
-    photo: "/images/evidence-board/board-trophy-1966.png",
+    photo: "/images/evidence-board/board-trophy-1966.webp",
   },
   {
     year: "1967 - 2026",
     text: "no evidence",
-    photo: "/images/evidence-board/board-no-evidence.png",
+    photo: "/images/evidence-board/board-no-evidence.webp",
   },
   {
     year: "present day",
     text: "the abandoned town is discovered",
-    photo: "/images/evidence-board/board-present-day.png",
+    photo: "/images/evidence-board/board-present-day.webp",
   },
 ];

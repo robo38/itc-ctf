@@ -4,12 +4,24 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>The Missing Trophy — Operation FLARE</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="image" href="/images/hero/hero-texture.webp" fetchpriority="high" />
+    <!-- Fonts are self-hosted (see src/fonts.css). Preload the two used above
+         the fold so text paints without a swap flash. -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Special+Elite&family=Fira+Code:wght@400;500;600&family=Rubik:wght@400;500;600&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/fonts/share-tech-mono-latin.woff2"
+      crossorigin
     />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/fonts/special-elite-latin.woff2"
+      crossorigin
+    />
+    <link rel="preconnect" href="https://basemaps.cartocdn.com" crossorigin />
   </head>
   <body>
     <div id="root"></div>

@@ -10,7 +10,7 @@ export function NavBar() {
     <header className="fixed top-0 z-40 w-full border-b border-bone/10 bg-[rgba(226,212,183,0.03)] backdrop-blur-[37.25px]">
       <div className="flex items-center justify-between gap-4 px-5 py-2 3xl:px-10 3xl:py-1">
         <a href="#top" className="shrink-0">
-          <img
+          <img decoding="async"
             src={brand.logo}
             alt="Flags CTF"
             className="h-[30px] w-auto xl:h-[41px] 3xl:h-[52px] 4xl:h-[62px]"
@@ -35,7 +35,7 @@ export function NavBar() {
         </nav>
 
         <a href="#allies" className="hidden shrink-0 xl:block">
-          <img
+          <img decoding="async"
             src={brand.mark}
             alt="ITC Club"
             className="h-[46px] w-auto mix-blend-lighten 3xl:h-[56px] 4xl:h-[66px]"

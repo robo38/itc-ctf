@@ -43,7 +43,7 @@ export function RadarSweep({ sweepRef, counterRef, beam }: RadarSweepProps) {
           style={{ maskImage: beamMask, WebkitMaskImage: beamMask }}
         >
           <div ref={counterRef} className="absolute inset-0 origin-center will-change-transform">
-            <img
+            <img loading="lazy" decoding="async"
               src="/images/timeline/timeline-radar.svg"
               alt=""
               className="absolute max-w-none brightness-[2.1] saturate-150"
